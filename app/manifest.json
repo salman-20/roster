@@ -1,0 +1,21 @@
+{
+  "id": "/roster/",
+  "name": "Shift Roster · Fraud Risk Management",
+  "short_name": "Roster",
+  "description": "Shift roster, swaps and change requests for the Fraud Risk Management team at Bank Sohar International.",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EDF0F4",
+  "theme_color": "#EDF0F4",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "New request", "short_name": "Request", "url": "../swap.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "My requests", "short_name": "Requests", "url": "../swap.html?tab=list", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
